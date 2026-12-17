@@ -1,0 +1,11 @@
+Crediti asset stock (licenze gratuite Pexels License: uso libero, attribuzione non obbligatoria)
+
+hero.mp4 / hero-m.mp4 / hero.jpg - Bandiere di preghiera tibetane nel vento, cielo e montagne
+  Pexels video 37832170 - https://www.pexels.com/video/vibrant-tibetan-prayer-flags-in-the-himalayas-37832170/
+momo.jpg - Momo al vapore con salsa piccante - Pexels 41076413 - https://www.pexels.com/photo/41076413/
+spezie.jpg - Spezie in ciotola e cucchiaio su fondo scuro - Pexels 5502080 - https://www.pexels.com/photo/5502080/
+dalbhat.jpg - Dal e riso basmati in pentolini di rame - Pexels 32825914 - https://www.pexels.com/photo/32825914/
+dolomiti-feltre.jpg - Agordo e le Dolomiti Bellunesi (provincia di Belluno) - Pexels 32365742 - https://www.pexels.com/photo/32365742/
+feltre-scalinata.jpg - Scalinata storica di Feltre (b/n) - Pexels 38515877 - https://www.pexels.com/photo/38515877/
+
+Le foto in assets/own/ sono del locale/clienti: vedi own/SOURCE.txt
