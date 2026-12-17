@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Osteria Colombina · Canal, Feltre · Da Kathmandu alle Dolomiti</title>
+<meta name="description" content="Osteria Colombina a Canal di Feltre: cucina veneta e nepalese, le alici in saor diversamente speziate, la casa con le bandiere di preghiera sotto la roccia.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1f2a44">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--lime:#f7f3ea;--paper:#fffdf8;--red:#b5262c;--night:#1f2a44;--saff:#e3a42b;--green:#2f7d4f;--blue:#2457a6;--ink:#22201c;--mute:#6d675d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Hanken Grotesk",system-ui,sans-serif;background:var(--lime);color:var(--ink);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 2.5rem);margin:0 auto}
+h1,h2,h3,.serif{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.08}
+.banner{background:var(--night);color:#e9e4d8;font-size:.78rem;text-align:center;padding:.45rem 1rem}
+.banner b{color:#fff}
+/* bandiere */
+.flags{display:flex;gap:6px;height:22px;overflow:hidden;padding:0 4px;position:relative}
+.flags::before{content:"";position:absolute;left:0;right:0;top:2px;height:1px;background:rgba(0,0,0,.35)}
+.flags i{flex:1 0 26px;max-width:38px;height:18px;margin-top:3px;transform-origin:top center;animation:wave 3.2s ease-in-out infinite}
+.flags i:nth-child(5n+1){background:#2457a6}.flags i:nth-child(5n+2){background:#f4f1ea;box-shadow:inset 0 0 0 1px #ddd6c8}.flags i:nth-child(5n+3){background:#b5262c}.flags i:nth-child(5n+4){background:#2f7d4f}.flags i:nth-child(5n+5){background:#e3a42b}
+.flags i:nth-child(odd){animation-delay:-1.4s}.flags i:nth-child(3n){animation-duration:2.7s}
+@keyframes wave{0%,100%{transform:skewX(0) scaleY(1)}50%{transform:skewX(-7deg) scaleY(.92)}}
+header{position:sticky;top:0;z-index:20;background:rgba(247,243,234,.94);backdrop-filter:blur(8px)}
+.hd{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.brand b{font-family:Gloock,serif;font-weight:400;font-size:1.45rem}
+.brand small{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-top:.25rem}
+nav.top{display:flex;gap:1.4rem;align-items:center;font-size:.92rem}
+nav.top a{text-decoration:none}
+nav.top a.call{background:var(--red);color:#fff;padding:.55rem 1rem;border-radius:99px;font-weight:700}
+@media(max-width:760px){nav.top a:not(.call){display:none}}
+/* hero */
+.hero{position:relative;min-height:min(88vh,780px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#2b3a5c url(assets/hero.jpg) center/cover}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,20,35,.1) 30%,rgba(15,20,35,.78))}
+.hero .in{position:relative;z-index:2;width:min(1160px,100% - 2.5rem);margin:0 auto;padding:0 0 4rem;display:grid;grid-template-columns:1.3fr .7fr;gap:3rem;align-items:end}
+.kick{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+.hero .kick{color:var(--saff)}
+.hero h1{font-size:clamp(2.6rem,7vw,5.4rem);margin:.6rem 0 1rem}
+.hero h1 em{font-style:normal;color:var(--saff)}
+.hero h1,.hero p{text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.hero p{max-width:34rem;font-size:1.08rem;opacity:.95}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.3rem;border-radius:99px;font-weight:700;text-decoration:none;font-size:.95rem}
+.btn.r{background:var(--red);color:#fff}.btn.g{border:1.5px solid rgba(255,255,255,.8);color:#fff}
+.card{background:var(--paper);color:var(--ink);padding:.7rem .7rem 1rem;transform:rotate(3deg);box-shadow:0 20px 50px rgba(0,0,0,.35);justify-self:end;width:min(320px,100%)}
+.card img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.card p{font-family:Gloock,serif;font-size:1.05rem;margin-top:.6rem;opacity:1}
+.card small{display:block;color:var(--mute);font-size:.8rem}
+@media(max-width:820px){.hero .in{grid-template-columns:1fr;gap:1.6rem;padding-bottom:2.6rem}.card{justify-self:start;width:150px;transform:rotate(-2deg);padding:.45rem .45rem .7rem}.card p{font-size:.9rem}}
+section{padding:5.5rem 0}
+.h2{font-size:clamp(2rem,4.6vw,3.4rem)}
+.h2 em{font-style:normal;color:var(--red)}
+.lead{font-size:1.1rem;color:#46413a;max-width:40rem;margin-top:1rem}
+/* due indirizzi */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:3rem;border-top:2px solid var(--ink)}
+.col{padding:2rem 2.2rem 2rem 0}
+.col+.col{padding:2rem 0 2rem 2.2rem;border-left:2px solid var(--ink)}
+.col h3{font-size:1.9rem}
+.col .kick{color:var(--mute)}
+.col ol{list-style:none;margin-top:1.2rem}
+.col li{padding:.8rem 0;border-bottom:1px dashed #cfc7b6}
+.col li b{display:block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.meet{margin-top:2.4rem;background:var(--night);color:#fff;padding:2rem 2.2rem;display:grid;grid-template-columns:auto 1fr;gap:1.6rem;align-items:center}
+.meet .d{font-family:Gloock,serif;font-size:3rem;color:var(--saff);line-height:1}
+.meet .d small{display:block;font-family:"Hanken Grotesk";font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:#cfd6e6;margin-top:.4rem}
+@media(max-width:760px){.two{grid-template-columns:1fr}.col{padding:1.6rem 0}.col+.col{border-left:0;border-top:2px solid var(--ink);padding:1.6rem 0}.meet{grid-template-columns:1fr;gap:.8rem;padding:1.6rem}}
+/* firma */
+.sig{background:var(--night);color:#fff;padding:0;overflow:hidden}
+.sig .g{display:grid;grid-template-columns:1fr 1fr;min-height:520px}
+.sig .ph{background:url(assets/spezie.jpg) center/cover}
+.sig .tx{padding:5rem 3.5rem;display:flex;flex-direction:column;justify-content:center}
+.sig .kick{color:var(--saff)}
+.sig h2{font-size:clamp(2.2rem,4.8vw,3.8rem);margin:.8rem 0 1rem}
+.sig p{color:#d5d9e4;max-width:32rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.chips span{border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:.35rem .85rem;font-size:.88rem}
+@media(max-width:820px){.sig .g{grid-template-columns:1fr}.sig .ph{min-height:260px}.sig .tx{padding:3rem 1.25rem}}
+/* piatti */
+.dishes{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.6rem}
+.dish figure{overflow:hidden;border-radius:4px;aspect-ratio:3/4;background:#ddd}
+.dish img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.dish:hover img{transform:scale(1.04)}
+.dish h3{font-size:1.2rem;margin-top:.8rem}
+.dish p{font-size:.9rem;color:var(--mute)}
+@media(max-width:900px){.dishes{grid-template-columns:1fr 1fr}}
+.menus{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:3rem}
+.mn{background:var(--paper);border:1px solid #e3dccd;padding:2rem;position:relative}
+.mn::before{content:"";position:absolute;left:0;right:0;top:0;height:5px}
+.mn.h::before{background:linear-gradient(90deg,#2457a6 20%,#f4f1ea 20% 40%,#b5262c 40% 60%,#2f7d4f 60% 80%,#e3a42b 80%)}
+.mn.k::before{background:var(--green)}
+.mn h3{font-size:1.7rem}
+.mn ul{list-style:none;margin-top:1rem}
+.mn li{padding:.55rem 0;border-bottom:1px dotted #d6cebd}
+.note{font-size:.86rem;color:var(--mute);margin-top:1.2rem}
+@media(max-width:760px){.menus{grid-template-columns:1fr}.mn{padding:1.5rem}}
+/* casa */
+.casa{background:var(--paper)}
+.mosaic{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:260px 260px;gap:.8rem;margin-top:2.6rem}
+.mosaic figure{position:relative;overflow:hidden;border-radius:4px}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic figcaption{position:absolute;left:.7rem;bottom:.7rem;background:rgba(255,253,248,.93);padding:.3rem .65rem;font-size:.82rem;border-radius:3px}
+.mosaic .a{grid-row:span 2}.mosaic .b{grid-column:span 2}
+@media(max-width:760px){.mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto}.mosaic figure{aspect-ratio:1}.mosaic .a{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}.mosaic .b{grid-column:span 2;aspect-ratio:16/10}}
+/* voti */
+.rev{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem;align-items:center}
+.score{font-family:Gloock,serif;font-size:clamp(5rem,12vw,8rem);line-height:.9;color:var(--red)}
+.score small{font-size:.3em;color:var(--ink)}
+.rank{margin-top:.8rem;font-weight:700}
+.quotes{display:grid;gap:1rem}
+.q{background:var(--paper);border-left:4px solid var(--saff);padding:1.1rem 1.3rem;font-family:Gloock,serif;font-size:1.2rem}
+@media(max-width:760px){.rev{grid-template-columns:1fr;gap:1.6rem}}
+/* orari */
+.hours{background:var(--night);color:#fff}
+.hours .kick{color:var(--saff)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:.5rem;margin-top:2.4rem}
+.day{border:1px solid rgba(255,255,255,.18);border-radius:4px;padding:1rem .7rem;min-height:150px;display:flex;flex-direction:column;gap:.4rem}
+.day b{font-family:Gloock,serif;font-weight:400;font-size:1.25rem}
+.day span{font-size:.86rem;color:#cfd6e6}
+.day.off{opacity:.45}
+.day.off span{text-decoration:line-through}
+.day.today{border-color:var(--saff);box-shadow:inset 0 0 0 1px var(--saff)}
+.day.today b::after{content:" · oggi";font-family:"Hanken Grotesk";font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--saff);vertical-align:middle}
+.now{margin-top:1.6rem;display:inline-flex;align-items:center;gap:.6rem;font-weight:700}
+.now i{width:10px;height:10px;border-radius:50%;background:#7a7a7a}
+.now.open i{background:#3fbf6f;box-shadow:0 0 0 5px rgba(63,191,111,.2)}
+@media(max-width:820px){.week{grid-template-columns:1fr;gap:.35rem}.day{min-height:0;flex-direction:row;align-items:baseline;justify-content:space-between;padding:.7rem .9rem}.day b{font-size:1.05rem}}
+/* dove */
+.dg{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.dg figure{border-radius:4px;overflow:hidden;aspect-ratio:4/5}
+.dg figure img{width:100%;height:100%;object-fit:cover}
+.ct{display:grid;gap:.7rem;margin-top:1.6rem}
+.ct a{display:flex;flex-direction:column;background:var(--paper);border:1px solid #e3dccd;padding:.9rem 1.1rem;text-decoration:none;border-radius:4px}
+.ct small{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red);font-weight:700}
+@media(max-width:820px){.dg{grid-template-columns:1fr;gap:2rem}.dg figure{aspect-ratio:4/3}}
+footer{background:#16192a;color:#b9bdc9;padding:2.6rem 0 6rem;font-size:.85rem}
+.mbar{display:none}
+@media(max-width:760px){.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30}.mbar a{padding:1rem;text-align:center;font-weight:700;text-decoration:none;color:#fff;background:var(--red)}.mbar a+a{background:var(--night)}}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.flags i{animation:none}}
+</style>
+</head>
+<body>
+<div class="banner">Anteprima proposta da <b>Carlo Popescu</b> · non ufficiale</div>
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#top"><b>Osteria Colombina</b><small>Canal · Feltre</small></a>
+    <nav class="top"><a href="#storia">Storia</a><a href="#cucina">Cucina</a><a href="#orari">Orari</a><a href="#dove">Dove</a><a class="call" href="tel:+393276550016">Chiama</a></nav>
+  </div>
+  <div class="flags" aria-hidden="true" id="fl"></div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <video id="hv" muted playsinline loop preload="none" poster="assets/hero.jpg" aria-hidden="true"></video>
+  <div class="in">
+    <div>
+      <span class="kick">Namaste · benvenuti a Canal</span>
+      <h1>Da Kathmandu a Canal, <em>sotto la roccia.</em></h1>
+      <p>Un'osteria di famiglia sulla vecchia strada dello Schener, riaperta da Bubu dopo anni in Nepal. Cucina veneta e nepalese, poche cose fatte con passione, e la casa con le bandiere di preghiera.</p>
+      <div class="btns"><a class="btn r" href="tel:+393276550016">Prenota: 327 655 0016</a><a class="btn g" href="#orari">Siete aperti oggi?</a></div>
+    </div>
+    <figure class="card rv"><img src="assets/own/esterno-bandierine.jpg" alt="La facciata dell'Osteria Colombina con le bandiere di preghiera e la roccia alle spalle"><p>Canal 40, Feltre</p><small>la casa bianca con gli scuri rossi</small></figure>
+  </div>
+</section>
+
+<section id="storia">
+  <div class="wrap">
+    <div class="rv"><span class="kick" style="color:var(--red)">Due indirizzi, una cucina</span>
+    <h2 class="h2">Una vita in Nepal, <em>un'osteria di famiglia.</em></h2>
+    <p class="lead">L'Osteria Colombina è sempre stata della famiglia: prima un casoin, poi un'osteria che la sorella Biba ha tenuto per venticinque anni. Bubu intanto era dall'altra parte del mondo.</p></div>
+    <div class="two">
+      <div class="col rv"><span class="kick">Di là</span><h3>Kathmandu</h3>
+        <ol>
+          <li><b>La scuola</b>Anni di vita in Nepal, con una scuola sua.</li>
+          <li><b>Il pastificio</b>La pasta italiana, a Kathmandu.</li>
+          <li><b>Piano B</b>Una trattoria tutta sua, fino al terremoto, alla crisi e al Covid.</li>
+        </ol>
+      </div>
+      <div class="col rv"><span class="kick">Di qua</span><h3>Canal di Feltre</h3>
+        <ol>
+          <li><b>Il casoin</b>La bottega di frazione, sulla strada tra la Serenissima e l'Austria.</li>
+          <li><b>L'osteria</b>Venticinque anni con Biba al banco.</li>
+          <li><b>La casa</b>Bianca, gli scuri rossi, la roccia alle spalle e ora le bandiere al vento.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="meet rv"><div class="d">15.02.2022<small>la riapertura</small></div><p>Bubu torna e riapre la Colombina. Da allora qui si trovano insieme le due cose che conosce meglio: la cucina di casa e quella del Nepal.</p></div>
+  </div>
+</section>
+
+<section class="sig" id="cucina">
+  <div class="g">
+    <div class="ph" role="img" aria-label="Spezie in una ciotola"></div>
+    <div class="tx rv">
+      <span class="kick">Il piatto della casa</span>
+      <h2>Le alici in saor, <br>a Kathmandu.</h2>
+      <p>Il saor veneziano, ma "diversamente speziato": pepe rosa, zenzero, mango e frutta secca. È il piatto che racconta meglio la Colombina, e quello di cui scrivono tutti.</p>
+      <div class="chips"><span>pepe rosa</span><span>zenzero</span><span>mango</span><span>frutta secca</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="rv"><span class="kick" style="color:var(--red)">Dalla cucina</span><h2 class="h2">Pochi piatti, <em>ognuno con una storia.</em></h2>
+    <p class="lead">L'equilibrio è quello che gli ospiti notano di più: il Veneto e il Nepal nello stesso piatto, senza forzature.</p></div>
+    <div class="dishes">
+      <article class="dish rv"><figure><img src="assets/own/ravioli-orientali.jpg" alt="Ravioli orientali" loading="lazy"></figure><h3>Ravioli orientali</h3><p>Ricotta, gorgonzola e noci.</p></article>
+      <article class="dish rv"><figure><img src="assets/own/polpette-merluzzo-piselli.jpg" alt="Polpette di merluzzo con crema di piselli" loading="lazy"></figure><h3>Polpette di merluzzo</h3><p>Crema di piselli e wasabi.</p></article>
+      <article class="dish rv"><figure><img src="assets/own/tartare-salmone-mango.jpg" alt="Tartare di salmone con mango" loading="lazy"></figure><h3>Tartare di salmone</h3><p>Coriandolo, mango e frutto della passione.</p></article>
+      <article class="dish rv"><figure><img src="assets/own/panzanella-frutta.jpg" alt="Panzanella di frutta" loading="lazy"></figure><h3>Panzanella di frutta</h3><p>Con lo zenzero.</p></article>
+    </div>
+    <div class="menus">
+      <div class="mn h rv"><span class="kick" style="color:var(--blue)">Dalla carta</span><h3>Tra Veneto e Nepal</h3><ul><li>Momo non momo, con ricotta, gorgonzola e mandorle</li><li>Baccalà alla nepalina</li><li>"Quasi canederli" di barbabietola in brodo</li><li>"Waffle" di pasta fillo al ragù di cervo</li><li>Gamberi al curry di lemongrass</li></ul></div>
+      <div class="mn k rv"><span class="kick" style="color:var(--green)">Menu</span><h3>km30</h3><ul><li>Porchetta di Valdobbiadene</li><li>Salumi di casa</li><li>Vini da qui fino all'Alto Adige</li><li>E per chi vuole viaggiare, c'è il menu Himalayano</li></ul></div>
+    </div>
+    <p class="note rv">Foto scattate dagli ospiti. Piatti presi dai menu e dalle recensioni: la carta cambia spesso.</p>
+  </div>
+</section>
+
+<section class="casa">
+  <div class="wrap">
+    <div class="rv"><span class="kick" style="color:var(--red)">La casa</span><h2 class="h2">Un posto tranquillo, <em>quasi magico.</em></h2>
+    <p class="lead">Una valle soleggiata ai piedi della roccia, i tavoli fuori, il cane che dorme al sole. Dentro, le travi, la stufa e i libri: ci si sente come in famiglia.</p></div>
+    <div class="mosaic">
+      <figure class="a rv"><img src="assets/own/sala-stufa.jpg" alt="La sala con la stufa in maiolica e il murale" loading="lazy"><figcaption>La sala con la stufa</figcaption></figure>
+      <figure class="b rv"><img src="assets/own/esterno-inverno.jpg" alt="L'osteria con le bandiere e le montagne" loading="lazy" style="object-position:center 60%"><figcaption>Le bandiere sulla strada dello Schener</figcaption></figure>
+      <figure class="rv"><img src="assets/own/filetto-gamberone.jpg" alt="Filetto con gamberone" loading="lazy"></figure>
+      <figure class="rv"><img src="assets/own/menu-feste.jpg" alt="Il menu delle Feste" loading="lazy"><figcaption>Il menu delle Feste</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap rev">
+    <div class="rv"><div class="score">4,9<small> / 5</small></div><p class="rank">Tripadvisor · 43 recensioni<br>n. 4 su 91 ristoranti a Feltre</p></div>
+    <div class="quotes">
+      <div class="q rv">Veneto e Nepal, in equilibrio.</div>
+      <div class="q rv">Accolti come in famiglia, da Bubu e Sasha.</div>
+      <div class="q rv">Pochi piatti, fatti con passione, a un prezzo giusto.</div>
+    </div>
+  </div>
+</section>
+
+<section class="hours" id="orari">
+  <div class="wrap">
+    <div class="rv"><span class="kick">Orari</span><h2 class="h2">Quando trovarci.</h2></div>
+    <div class="week" id="week"></div>
+    <div class="now" id="now"><i></i><span>&nbsp;</span></div>
+  </div>
+</section>
+
+<section id="dove">
+  <div class="wrap dg">
+    <div class="rv">
+      <span class="kick" style="color:var(--red)">Dove siamo</span>
+      <h2 class="h2">Canal 40, <em>Feltre.</em></h2>
+      <p class="lead">Nella frazione di Canal, sulla vecchia strada dello Schener. Parcheggio davanti, tavoli fuori quando c'è il sole.</p>
+      <div class="ct">
+        <a href="tel:+393276550016"><small>Telefono</small>327 655 0016</a>
+        <a href="mailto:osteria@osteriacolombina.it"><small>Email</small>osteria@osteriacolombina.it</a>
+        <a href="https://www.instagram.com/lanuovaosteriacolombina/" target="_blank" rel="noopener"><small>Instagram</small>@lanuovaosteriacolombina</a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Osteria+Colombina+Canal+40+Feltre" target="_blank" rel="noopener"><small>Indicazioni</small>Apri il percorso in Google Maps</a>
+      </div>
+    </div>
+    <figure class="rv"><img src="assets/own/esterno-strada.jpg" alt="I tavoli fuori dall'osteria e il cane al sole" loading="lazy"></figure>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><p>Osteria Colombina · Frazione Canal 40, 32032 Feltre (BL) · 327 655 0016</p><p style="margin-top:.5rem;opacity:.8">Anteprima realizzata da Carlo Popescu come proposta. Voto da Tripadvisor (dicembre 2026). Foto del locale e dei piatti pubblicate dagli ospiti; video e immagini di spezie da archivi gratuiti (Pexels).</p></div></footer>
+<nav class="mbar"><a href="tel:+393276550016">Chiama</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Osteria+Colombina+Canal+40+Feltre" target="_blank" rel="noopener">Indicazioni</a></nav>
+<script>
+(function(){
+var f=document.getElementById("fl"),s="";for(var i=0;i<60;i++)s+="<i></i>";f.innerHTML=s;
+var D=[["Lunedì",[]],["Martedì",[]],["Mercoledì",[[12,14.5],[18,23]]],["Giovedì",[[12,14.5],[18,23]]],["Venerdì",[[12,14.5],[18,23]]],["Sabato",[[12,14.5],[18,23]]],["Domenica",[[12,16.5]]]];
+function fm(x){var h=Math.floor(x),m=Math.round((x-h)*60);return h+(m?":"+(m<10?"0":"")+m:"")}
+var o={};new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date()).forEach(function(x){o[x.type]=x.value});
+var idx=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].indexOf(o.weekday),h=(+o.hour%24)+(+o.minute)/60,w="";
+D.forEach(function(d,i){var t=d[1].length?d[1].map(function(r){return fm(r[0])+"–"+fm(r[1])}).join(" · "):"chiuso";w+='<div class="day'+(d[1].length?"":" off")+(i===idx?" today":"")+'"><b>'+d[0]+'</b><span>'+t+'</span></div>'});
+document.getElementById("week").innerHTML=w;
+var today=D[idx][1],open=today.some(function(r){return h>=r[0]&&h<r[1]}),nx=today.filter(function(r){return r[0]>h})[0],n=document.getElementById("now");
+n.className="now"+(open?" open":"");n.querySelector("span").textContent=open?"Adesso siamo aperti":(nx?"Oggi apriamo alle "+fm(nx[0]):(today.length?"Per oggi abbiamo chiuso":"Oggi è il giorno di riposo"));
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("on");io.unobserve(x.target)}})},{threshold:.12});document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+var v=document.getElementById("hv"),c=navigator.connection||{};
+if(!(c.saveData||/2g/.test(c.effectiveType||"")||matchMedia("(prefers-reduced-motion:reduce)").matches)){v.src=innerWidth<700?"assets/hero-m.mp4":"assets/hero.mp4";v.play().catch(function(){})}
+})();
+</script>
+</body>
+</html>
